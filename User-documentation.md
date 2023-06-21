@@ -2,7 +2,7 @@
 
 Registers based on RegistryKit use approaches in line with registration procedures outlined in ISO 19135-1. (RegistryKit is being updated to support the latest draft of that standard and is currently about 40% of the way there.)
 
-The actions one may take in register GUI depend on whether the current user is a stakeholder, and what is that stakeholder’s role according to registry metadata. The roles correspond to ISO 19135-1 and include: submitter, register manager, control body, and register owner.
+The actions one may take in register GUI depending on whether the current user is a stakeholder, and what that stakeholder’s role is according to registry metadata. The roles correspond to ISO 19135-1 and include: submitter, register manager, control body, and register owner.
 
 Any changes to the register are made by submitting stakeholder creating a proposal (formerly change request or CR) and having it accepted after a review: first by register manager, then by control body, with possibility of appeal to register owner in case of rejection by the above.
 
