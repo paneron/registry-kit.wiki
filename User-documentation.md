@@ -4,14 +4,14 @@ Registers based on RegistryKit use approaches in line with registration procedur
 
 The actions one may take in register GUI depending on whether the current user is a stakeholder, and what that stakeholder’s role is according to registry metadata. The roles correspond to ISO 19135-1 and include: submitter, register manager, control body, and register owner.
 
-Any changes to the register are made by submitting stakeholder creating a proposal (formerly change request or CR) and having it accepted after a review: first by register manager, then by control body, with possibility of appeal to register owner in case of rejection by the above.
+Any changes to the register are made by submitting stakeholder creating a proposal (formerly change request or CR) and having it accepted after a review: first by the register manager, then by the control body, with the possibility of appeal to register owner in case of rejection by the above.
 
-A proposal can include new items (not yet existing in the register), as well as clarifications or amendments to already existing items. A newly created item becomes “valid” when relevant proposal is accepted. A valid item can be clarified in subsequent proposals any number of times, and finally amended (either simply retired or superseded with another item). Once amended, a register item is no longer considered “valid” or current and cannot be further clarified. 
+A proposal can include new items (not yet existing in the register), as well as clarifications or amendments to already existing items. A newly created item becomes “valid” when the relevant proposal is accepted. A valid item can be clarified in subsequent proposals any number of times, and finally amended (either simply retired or superseded with another item). Once amended, a register item is no longer considered “valid” (nor “current”) and cannot be further clarified. 
 
 Standard compatibility notes:
 
 - As of now, registers based on RegistryKit are all append-only; removal of items is possible but RegistryKit does not facilitate that in its GUI.
-- Registers based on RegistryKit can still support subregisters, but that after being seen a bit contrived is no longer a thing in the latest ISO 19135 (relevant functionality will be removed and any registers relying on RegistryKit will be migrated to subregister-free structures).
+- Registers based on RegistryKit can still support subregisters, but after being seen as a bit contrived, it is no longer a thing in the latest ISO 19135 (relevant functionality will be removed and any registers relying on RegistryKit will be migrated to subregister-free structures).
 
 ## GUI
 
@@ -23,36 +23,36 @@ RegistryKit features a tabbed GUI, where the following items are always opened i
 - A proposal, containing any number of register items
 - Register metadata (version, stakeholders)
 
-The “home” (or “new”) tab, always available, contains a shortcut for creating a proposal
+The “home” (or “new”) tab, always available, contains a shortcut for creating a proposal.
 
 ### Sidebars
 
-Sidebars can be configured to appear either on the left or on the right. There are multiple sidebars, which can be switched between through icons next to the edge of the window. The main sidebars are 1) Browse, showing items by item class or subregister (if applicable), 2) Search, and 3) Proposals. Double clicking a register item or a proposal shown in any sidebar will open that item in a new tab (or focus that item’s tab if already open).
+Sidebars can be configured to appear either on the left or the right. There are multiple sidebars, which can be switched between, through icons next to the edge of the window. The main sidebars are 1) Browse, showing items by item class or subregister (if applicable), 2) Search, and 3) Proposals. Double clicking a register item or a proposal shown in any sidebar will open that item in a new tab (or focus that item’s tab if already open).
 
 ### Active proposal
 
 Activating a proposal is required to make changes, and can be useful when reviewing changes.
 
-A proposal can be made “active” by clicking the “Work on this proposal” or “Activate proposal” button in the main toolbar in proposal tab. There can be only one proposal active at a given time.
+A proposal can be made “active” by clicking the “Work on this proposal” or “Activate proposal” button in the main toolbar in the Proposal tab. There can be only one proposal active at a given time.
 
-The effects of active proposal:
+The effects of active proposal are listed as follows:
 
 1. All register item tabs and all sidebars will include data _as of_ active proposal. I.e.:
 
    - if there are any new items, they will also appear in searches and browsers;
    - any clarified or amended items will be shown as such.
 
-2. A tab displaying an already-existing register item will allow to clarify, retire, supersede that item (subject to status), or to use that item as template to propose a new item.
+2. A tab displaying an already-existing register item will allow to clarify, retire, supersede that item (subject to status), or to use that item as a template to propose a new item.
 
-3. Browser sidebar will show an action to propose a new item if you click the “more” button (triple dot) near register item class label.
+3. Browser sidebar will show an action to propose a new item if you click the “more” button (triple dot) near the register item class label.
 
-Active proposal is indicated by a red bar on top of application window. Clicking that bar navigates to the tab displaying the active proposal, where it can be deactivated.
+Active proposal is indicated by a red bar on top of the application window. Clicking that bar navigates to the tab displaying the active proposal, where it can be deactivated.
 
 ## Proposal process overview
 
 ### Submitter
 
-- From the Home tab, hover the Propose item, enter some short label and click the button right next to the text field. Enter any label that is useful in finding this proposal draft; you will specify a full justification later.
+- From the Home tab, hover over the Propose item, input some short label and click the button right next to the text field. Enter any label that is useful in finding this proposal draft; you will specify a full justification later.
 
   This should create a new proposal draft and open that proposal in a new tab.
 
@@ -96,4 +96,4 @@ Active proposal is indicated by a red bar on top of application window. Clicking
 
 - Approve or reject proposal with a note.
 
-- Approved (accepted) proposal will make items in the proposal have effect in published register version, once changes are synchronized.
+  Approved (accepted) proposal will make items in the proposal take effect in the published register version, once all changes have been synchronized.
