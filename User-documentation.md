@@ -2,11 +2,11 @@
 
 Registers based on RegistryKit use approaches in line with registration procedures outlined in ISO 19135-1. (RegistryKit is being updated to support the latest draft of that standard and is currently about 40% of the way there.)
 
-The list of available actions one may take in register GUI depends on whether the current user is a stakeholder, and what that stakeholder’s role is according to registry metadata. The roles correspond to ISO 19135-1 and include: submitter, register manager, control body, and register owner.
+The actions one may take in register GUI depend on whether the current user is a stakeholder, and what that stakeholder’s role is according to registry metadata. The roles correspond to ISO 19135-1 and include: submitter, register manager, control body, and register owner.
 
 Any changes to the register are made by submitting stakeholder creating a proposal (formerly change request or CR) and having it accepted after a review: first by the register manager, then by the control body, with the possibility of appeal to register owner in case of rejection by the above.
 
-A proposal can include new items (not yet existing in the register), as well as clarifications or amendments to already existing items. A newly created item becomes “valid” when the relevant proposal is accepted. A valid item can be clarified in subsequent proposals any number of times, and finally amended (either simply retired or superseded with another item). Once amended, a register item is no longer considered “valid” (nor “current”) and cannot be further clarified. 
+A proposal can include new items (not yet existing in the register), as well as clarifications or amendments to already existing items. A newly created item becomes “valid” when the relevant proposal is accepted. A valid item can be clarified in subsequent proposals any number of times, and finally amended (either simply retired or superseded with another item). Once amended, a register item is no longer considered “valid” (or current) and cannot be further clarified. 
 
 Standard compatibility notes:
 
@@ -23,7 +23,7 @@ RegistryKit features a tabbed GUI, where the following items are always opened i
 - A proposal, containing any number of register items
 - Register metadata (version, stakeholders)
 
-The “home” (or “new”) tab, always available, contains a shortcut for creating a proposal.
+The “home” (or “new”) tab, always available, contains entry points to creating a draft proposal and viewing/editing register metadata.
 
 ### Sidebars
 
@@ -33,7 +33,7 @@ Sidebars can be configured to appear either on the left or the right. There are 
 
 Activating a proposal is required to make changes, and can be useful when reviewing changes.
 
-A proposal can be made “active” by clicking the “Work on this proposal” or “Activate proposal” button in the main toolbar in the Proposal tab. There can be only one proposal active at a given time.
+A proposal can be made “active” by clicking the “Work on this proposal” or “Activate proposal” button in the main toolbar in that proposal’s tab. There can be only one proposal active at a given time.
 
 The effects of active proposal are listed as follows:
 
@@ -52,7 +52,7 @@ Active proposal is indicated by a red bar on top of the application window. Clic
 
 ### Submitter
 
-- From the Home tab, hover over the Propose item, input some short label and click the button right next to the text field. Enter any label that is useful in finding this proposal draft; you will specify a full justification later.
+- From the Home tab, hover over the Propose item, enter some short label and click the button right next to the text field. Enter any label that is useful in finding this proposal draft; you will specify a full justification later.
 
   This should create a new proposal draft and open that proposal in a new tab.
 
@@ -96,4 +96,4 @@ Active proposal is indicated by a red bar on top of the application window. Clic
 
 - Approve or reject proposal with a note.
 
-  Approved (accepted) proposal will make items in the proposal take effect in the published register version, once all changes have been synchronized.
+  Approved (accepted) proposal will make items in the proposal take effect in the published register version, once relevant changes get synchronized.
