@@ -1,3 +1,3 @@
-Welcome to the registry-kit wiki!
+Welcome to RegistryKit wiki.
 
 [[User documentation]]
